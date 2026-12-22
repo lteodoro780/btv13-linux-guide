@@ -22,12 +22,13 @@ Este repositório **não** distribui firmware original, dumps de eMMC, APKs, cha
 
 ## Resultado dos testes
 
-- Dispositivo-alvo: **BTV13**
-- Plataforma observada: **Amlogic SC2**
-- Boot por pendrive: procedimento em validação; confira a compatibilidade da imagem antes de testar
-- Sessão gráfica: há relato de tela cinza e falha do LightDM
-- Gravação pelo Windows: teste documentado com AML Tools, cabo USB-A × USB-A e botão reset pressionado durante a detecção
-- Imagem usada no teste Windows: SlimBOX para **X96Max Plus Ultra**, obtida na página de origem indicada no guia; não é compatibilidade genérica para todo BTV13
+| Placa e revisão | Imagem | Etapa observada | Resultado |
+| --- | --- | --- | --- |
+| BTV13, Amlogic SC2, revisão não registrada | Linux, versão não registrada | Boot USB | Em validação |
+| BTV13, revisão não registrada | Linux com LightDM | Sessão gráfica | Há relato de tela cinza. Causa em investigação |
+| BTV13, revisão não registrada | SlimBOX para X96Max Plus Ultra | Detecção e gravação com AML Tools no Windows | Teste documentado com cabo USB-A × USB-A e reset pressionado na detecção. Compatibilidade com outras revisões não demonstrada |
+
+Para comparar novos relatos, registre uma linha por combinação de placa e imagem. Separe detecção, gravação, primeiro boot e teste de periféricos.
 
 Consulte a página de [status e compatibilidade](docs/00-status-e-compatibilidade.md) antes de considerar qualquer procedimento como comprovado.
 
